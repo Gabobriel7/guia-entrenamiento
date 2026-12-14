@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="es" data-raiz="..">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Registro de avance · Guía de entrenamiento</title>
+<meta name="description" content="Registro de las pruebas de avance cada 4 semanas: flexiones, plancha, burpees en un minuto, test de la pared y molestias de cuello y zona lumbar. Se guarda en el navegador y se puede descargar como CSV.">
+<meta name="theme-color" content="#0d6b61">
+<link rel="icon" href="../assets/icono.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/estilo.css">
+<script>try{var t=JSON.parse(localStorage.getItem("guia-entrenamiento:tema"));if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+<script src="../assets/paginas.js" defer></script>
+<script src="../assets/guia.js" defer></script>
+<script src="../assets/registro.js" defer></script>
+</head>
+<body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+<header class="barra">
+<button class="boton-barra menu-boton" type="button" aria-controls="menu" aria-expanded="false">Menú</button>
+<a class="marca" href="../index.html">Guía de <span>entrenamiento</span></a>
+<button class="boton-barra tema-boton" type="button" aria-label="Cambiar entre tema claro y oscuro">Tema</button>
+</header>
+<nav id="menu" class="menu" aria-label="Contenido de la guía"></nav>
+<main id="contenido" class="pagina">
+<p class="migas">Herramientas · 2 de 3</p>
+<h1>Registro de avance</h1>
+<p class="bajada">Las pruebas de las semanas 1, 4, 8 y 12. Los números motivan más que el espejo y te dicen si el plan está funcionando.</p>
+
+<div class="ficha">
+<div><strong>Cuándo</strong>Semanas 1, 4, 8 y 12, al empezar la rutina A, después de calentar</div>
+<div><strong>Dónde se guarda</strong>Solo en este navegador; puedes descargarlo como CSV</div>
+</div>
+<nav class="indice-pagina" aria-label="En esta página"></nav>
+
+<h2 id="pruebas">Cómo hacer cada prueba</h2>
+<ol class="pasos">
+<li><strong>Flexiones:</strong> en tu variante actual (o en la más difícil que puedas hacer bien), el máximo de repeticiones seguidas con buena técnica. La prueba termina cuando la cadera cae o ya no bajas completo. Anota la variante, para comparar peras con peras.</li>
+<li><strong>Plancha:</strong> descansa 2 minutos y haz la plancha en antebrazos el máximo de tiempo, hasta 2 minutos. Termina cuando la cadera empieza a caer o a subir.</li>
+<li><strong>Burpees</strong> (desde la semana 4): descansa 2 minutos y haz los que puedas en un minuto, en tu nivel y sin que la técnica se desarme. Anota el nivel en las notas.</li>
+<li><strong><a href="../postura/entender-tu-postura.html#test-pared">Test de la pared</a>:</strong> ¿la nuca toca sin forzar? ¿Cuánto cabe en la zona lumbar?</li>
+<li><strong>Molestias:</strong> de 0 a 10, cuánto te molestaron la zona lumbar y el cuello en promedio durante la última semana.</li>
+</ol>
+
+<h2 id="anotar">Anotar una prueba</h2>
+<form id="form-registro">
+<div class="campos">
+<label>Fecha <input type="date" id="r-fecha" required></label>
+<label>Flexiones seguidas <input type="number" id="r-flexiones" min="0" max="200" inputmode="numeric"></label>
+<label>Variante de flexión
+<select id="r-variante">
+<option value="">—</option>
+<option>pared</option>
+<option>silla</option>
+<option>rodillas</option>
+<option>completas</option>
+<option>pies elevados</option>
+</select></label>
+<label>Plancha <span>segundos</span><input type="number" id="r-plancha" min="0" max="600" inputmode="numeric"></label>
+<label>Burpees en 1 minuto <input type="number" id="r-burpees" min="0" max="60" inputmode="numeric"></label>
+<label>Nuca en la pared
+<select id="r-nuca">
+<option value="">—</option>
+<option>toca sin forzar</option>
+<option>toca forzando</option>
+<option>no llega</option>
+</select></label>
+<label>Hueco lumbar
+<select id="r-hueco">
+<option value="">—</option>
+<option>mano plana</option>
+<option>más que una mano</option>
+<option>no cabe la mano</option>
+</select></label>
+<label>Molestia lumbar <span>0 a 10, promedio de la semana</span><input type="number" id="r-lumbar" min="0" max="10" inputmode="numeric"></label>
+<label>Molestia de cuello <span>0 a 10, promedio de la semana</span><input type="number" id="r-cuello" min="0" max="10" inputmode="numeric"></label>
+</div>
+<label class="campo">Notas <span>nivel de burpees, cómo te sentiste, qué cambiar</span><textarea id="r-notas" maxlength="300"></textarea></label>
+<div class="botones">
+<button type="submit" class="boton">Guardar prueba</button>
+</div>
+</form>
+
+<h2 id="historial">Tu historial</h2>
+<p id="resumen-registro" class="clave" aria-live="polite"></p>
+<div class="tabla"><table>
+<thead><tr><th>Fecha</th><th>Semana</th><th>Flexiones</th><th>Plancha</th><th>Burpees</th><th>Pared</th><th>Lumbar / cuello</th><th></th></tr></thead>
+<tbody id="tabla-registro"><tr><td colspan="8" class="vacio">Activa JavaScript para usar el registro.</td></tr></tbody>
+</table></div>
+<div class="botones">
+<button type="button" class="boton secundario" id="exportar-registro">Descargar CSV</button>
+</div>
+<p class="chico suave">La columna "Semana" se calcula con tu <a href="../inicio/plan-semanal.html#fecha">fecha de inicio</a>. El CSV usa punto y coma como separador, que es lo que espera Excel en español; también se abre en Google Sheets.</p>
+
+<h2 id="leer">Cómo leer tus resultados</h2>
+<ul>
+<li><strong>Si las pruebas suben</strong> (o la variante es más difícil con números parecidos), el plan funciona: sigue igual.</li>
+<li><strong>Si se estancan dos pruebas seguidas,</strong> revisa lo básico antes de cambiar el plan: ¿estás durmiendo bien?, ¿estás subiendo de variante cuando toca?, ¿cumples las dos rutinas por semana?</li>
+<li><strong>Si las molestias suben,</strong> baja la exigencia una semana (ver <a href="../inicio/plan-semanal.html#semana-mala">semanas suaves</a>) y revisa la técnica de los ejercicios que te cargan. Si siguen, consulta.</li>
+</ul>
+<div class="nota"><strong>Tus datos</strong>
+<p>Se guardan solo en este navegador, en este dispositivo. Si borras los datos de navegación o cambias de celular, se pierden: descarga el CSV de vez en cuando como respaldo.</p>
+</div>
+<div class="fin-pagina"><button class="marcar" type="button">Marcar como leída</button></div>
+<nav class="anterior-siguiente" aria-label="Páginas anterior y siguiente"></nav>
+</main>
+<footer class="pie">Guía de entrenamiento: boxeo, fuerza con el propio peso y postura · No reemplaza la evaluación de un profesional de la salud.</footer>
+</body>
+</html>

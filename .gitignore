@@ -1,0 +1,7 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# Hojas de revisión de las figuras (python3 scripts/dibujar_figuras.py --catalogo catalogo)
+catalogo/

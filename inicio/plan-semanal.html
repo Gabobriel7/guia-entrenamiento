@@ -1,0 +1,195 @@
+<!doctype html>
+<html lang="es" data-raiz="..">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Tu semana y las fases · Guía de entrenamiento</title>
+<meta name="description" content="Cómo encajan el box de lunes y jueves, la fuerza en casa y la postura diaria en una semana, y cómo subir la exigencia en 12 semanas: fases, doble progresión, clases de la mañana, checklist semanal y pruebas de avance.">
+<meta name="theme-color" content="#0d6b61">
+<link rel="icon" href="../assets/icono.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/estilo.css">
+<script>try{var t=JSON.parse(localStorage.getItem("guia-entrenamiento:tema"));if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+<script src="../assets/paginas.js" defer></script>
+<script src="../assets/guia.js" defer></script>
+</head>
+<body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+<header class="barra">
+<button class="boton-barra menu-boton" type="button" aria-controls="menu" aria-expanded="false">Menú</button>
+<a class="marca" href="../index.html">Guía de <span>entrenamiento</span></a>
+<button class="boton-barra tema-boton" type="button" aria-label="Cambiar entre tema claro y oscuro">Tema</button>
+</header>
+<nav id="menu" class="menu" aria-label="Contenido de la guía"></nav>
+<main id="contenido" class="pagina">
+<p class="migas">Empezar · 2 de 2</p>
+<h1>Tu semana y las fases</h1>
+<p class="bajada">Cómo encajan el box, la fuerza y la postura en tu semana, y cómo subir la exigencia durante 12 semanas sin lesionarte ni quemarte.</p>
+
+<div class="ficha">
+<div><strong>Box</strong>Lunes y jueves, 19:15 a 20:30</div>
+<div><strong>Fuerza en casa</strong>Martes (rutina A) y viernes (rutina B), 35 a 45 minutos</div>
+<div><strong>Postura</strong>10 minutos diarios y pausas cada hora sentado</div>
+<div><strong>En total</strong>Unas 5 horas a la semana</div>
+</div>
+<nav class="indice-pagina" aria-label="En esta página"></nav>
+
+<h2 id="fecha">Tu fecha de inicio</h2>
+<p>Elige el día en que empiezas (idealmente un lunes). Con eso la guía calcula en qué semana y fase vas, y en cada ejercicio destaca la dosis que te toca.</p>
+<div class="fecha-inicio">
+<label for="fecha-inicio"><strong>Empiezo el</strong></label>
+<input type="date" id="fecha-inicio">
+<button type="button" class="boton secundario" id="empezar-hoy">Empiezo esta semana</button>
+</div>
+<p class="hoy-caja" data-semana-actual>Activa JavaScript para calcular tu semana.</p>
+
+<h2 id="semana">La semana base</h2>
+<div class="semana">
+<div class="dia" data-dia="1"><h3>Lunes</h3><ul>
+<li><span class="tag box">Box</span>Clase de 19:15 a 20:30</li>
+<li><span class="tag postura">Postura</span><a href="../postura/rutina-diaria.html">Rutina diaria</a></li>
+</ul></div>
+<div class="dia" data-dia="2"><h3>Martes</h3><ul>
+<li><span class="tag fuerza">Fuerza</span><a href="../fuerza/rutina-a.html">Rutina A</a></li>
+<li><span class="tag postura">Postura</span><a href="../postura/rutina-diaria.html">Rutina diaria</a></li>
+</ul></div>
+<div class="dia" data-dia="3"><h3>Miércoles</h3><ul>
+<li><span class="tag descanso">Suave</span>Caminar 30 minutos</li>
+<li><span class="tag postura">Postura</span><a href="../postura/rutina-diaria.html">Rutina diaria</a></li>
+<li class="opcional">Opcional desde la fase 2: <a href="../inicio/plan-semanal.html#clases-manana">box de 10:15</a> en vez de caminar</li>
+</ul></div>
+<div class="dia" data-dia="4"><h3>Jueves</h3><ul>
+<li><span class="tag box">Box</span>Clase de 19:15 a 20:30</li>
+<li><span class="tag postura">Postura</span><a href="../postura/rutina-diaria.html">Rutina diaria</a></li>
+</ul></div>
+<div class="dia" data-dia="5"><h3>Viernes</h3><ul>
+<li><span class="tag fuerza">Fuerza</span><a href="../fuerza/rutina-b.html">Rutina B</a></li>
+<li><span class="tag postura">Postura</span><a href="../postura/rutina-diaria.html">Rutina diaria</a></li>
+<li class="opcional">Si vas al <a href="../inicio/plan-semanal.html#clases-manana">box de 10:15</a>, la rutina B pasa al sábado</li>
+</ul></div>
+<div class="dia" data-dia="6"><h3>Sábado</h3><ul>
+<li><span class="tag cardio">Opcional</span><a href="../fuerza/burpees-y-cardio.html#sabado">Sombra y cardio</a>, desde la fase 2</li>
+<li><span class="tag descanso">Si no</span>Descanso o caminar</li>
+</ul></div>
+<div class="dia" data-dia="7"><h3>Domingo</h3><ul>
+<li><span class="tag descanso">Descanso</span>Recuperar de verdad</li>
+</ul></div>
+</div>
+<h3>Por qué está ordenada así</h3>
+<ul>
+<li><strong>La fuerza va en los días sin box.</strong> Así cada sesión empieza con energía, y entre martes y viernes hay tres días: tiempo de sobra para recuperar los mismos músculos.</li>
+<li><strong>El miércoles es suave</strong> para llegar descansado al box del jueves.</li>
+<li><strong>El domingo es de descanso total.</strong> El músculo se fortalece mientras descansas, no mientras entrenas.</li>
+<li><strong>La postura va todos los días</strong> porque funciona más como hábito que como entrenamiento: diez minutos diarios rinden más que una hora el domingo. Hazla a la hora que te acomode: al despertar, entre bloques de estudio o como cierre de la rutina de fuerza.</li>
+<li><strong>Caminar al gimnasio cuenta.</strong> Los 20 minutos de ida son un calentamiento perfecto y los de vuelta, una vuelta a la calma.</li>
+</ul>
+
+<h2 id="fases">Las tres fases</h2>
+<p>Cada fase sube un poco la exigencia. Las semanas son orientativas: si al terminar una fase todavía te cuesta la técnica, quédate una o dos semanas más. No hay apuro.</p>
+<div class="fases">
+<div class="fase" data-fase="1">
+<h3>Fase 1: aprender</h3>
+<p class="cuando">Semanas 1 y 2</p>
+<ul>
+<li><strong>Fuerza:</strong> 2 series de cada ejercicio, en la variante más fácil que te quede cómoda. Termina cada serie con 3 o 4 repeticiones en reserva.</li>
+<li><strong>Burpees:</strong> todavía no. Si quieres, practica el nivel 1 (2&nbsp;×&nbsp;5, lento) al final de la rutina B.</li>
+<li><strong>Postura:</strong> la rutina diaria completa. Es la prioridad de esta fase.</li>
+<li><strong>Box:</strong> solo las clases de la tarde.</li>
+</ul>
+</div>
+<div class="fase" data-fase="2">
+<h3>Fase 2: construir la base</h3>
+<p class="cuando">Semanas 3 a 6</p>
+<ul>
+<li><strong>Fuerza:</strong> 3 series, con 2 o 3 repeticiones en reserva. Sube de variante con la <a href="#progresar">doble progresión</a>.</li>
+<li><strong>Burpees:</strong> EMOM de 5 minutos al final de la rutina B (3 a 5 burpees de nivel 2 o 3 por minuto).</li>
+<li><strong>Opcional:</strong> una clase de la mañana a la semana, o la sesión de sombra y cardio del sábado.</li>
+<li><strong>Postura:</strong> sigue diaria. Agrega la retracción cervical acostado.</li>
+</ul>
+</div>
+<div class="fase" data-fase="3">
+<h3>Fase 3: progresar</h3>
+<p class="cuando">Semanas 7 a 12</p>
+<ul>
+<li><strong>Fuerza:</strong> 3 o 4 series, con 1 o 2 repeticiones en reserva, en variantes más difíciles: flexiones completas, sentadilla búlgara, peso muerto con mochila.</li>
+<li><strong>Burpees:</strong> EMOM de 8 a 10 minutos, o la escalera.</li>
+<li><strong>Opcional:</strong> hasta dos clases de la mañana a la semana si duermes bien y no arrastras cansancio, manteniendo el domingo libre.</li>
+<li><strong>Semana 12:</strong> pruebas finales y nuevas metas.</li>
+</ul>
+</div>
+</div>
+<p><strong>Después de la semana 12</strong> tienes dos caminos: seguir en la fase 3 con variantes más difíciles y metas nuevas (por ejemplo, 20 flexiones seguidas o un minuto de plancha lateral por lado), o cambiar la fecha de inicio y repetir el ciclo partiendo desde un nivel más alto.</p>
+
+<h2 id="progresar">Cómo subir de nivel: la doble progresión</h2>
+<p>Para seguir mejorando, el estímulo tiene que crecer de a poco; si no crece, el cuerpo no tiene motivo para adaptarse, y si crece de golpe, aparecen las lesiones. Es el principio de la <strong>sobrecarga progresiva</strong>. Con el propio peso no puedes agregar kilos fácilmente, así que se progresa en dos pasos:</p>
+<ol class="pasos">
+<li>Cada ejercicio tiene un <strong>rango de repeticiones</strong>, por ejemplo 8 a 12. Elige una variante con la que llegues al número bajo (8) con buena técnica.</li>
+<li>Sesión a sesión, intenta sumar una repetición en alguna serie.</li>
+<li>Cuando hagas el número alto (12) <strong>en todas las series</strong> y con buena técnica, pasa a la variante siguiente, más difícil, y vuelve al número bajo.</li>
+</ol>
+<div class="nota"><strong>Ejemplo con flexiones</strong>
+<p>Semana 1: 2&nbsp;×&nbsp;8 con las manos en una silla. Semana 4: 3&nbsp;×&nbsp;12 en la silla, así que subes de nivel. Semana 5: 3&nbsp;×&nbsp;8 con rodillas en el suelo. Y así hasta las flexiones completas.</p>
+</div>
+<p>En los ejercicios que se sostienen (plancha, plancha lateral) se progresa igual, pero con segundos: cuando completes el máximo de la fase en todas las series, pasa a la variante más difícil.</p>
+
+<h2 id="clases-manana">Si vas a una clase de la mañana</h2>
+<p>Son opcionales: el plan funciona completo sin ellas. Si un día te dan ganas, sigue estas reglas para no acumular cansancio:</p>
+<ul>
+<li><strong>Nunca dos sesiones exigentes el mismo día.</strong> Por eso no se recomiendan las clases de lunes en la mañana: ese día ya tienes box en la tarde.</li>
+<li><strong>Miércoles:</strong> la clase reemplaza la caminata. Es la mejor opción, porque no mueve nada más.</li>
+<li><strong>Viernes:</strong> la rutina B pasa al sábado, y ese sábado no haces la sesión opcional.</li>
+<li><strong>Cuántas:</strong> como máximo una por semana en la fase 2 y dos en la fase 3, siempre con un día de descanso total.</li>
+</ul>
+<p>Sobre la lata de caminar temprano: piensa en esos 20 minutos como tu calentamiento, que de todas formas tendrías que hacer. Deja la ropa lista la noche anterior y decide el día antes, no en la mañana: a las 9 la cama siempre gana.</p>
+
+<h2 id="checklist">Checklist de esta semana</h2>
+<p>Se desmarca sola cada lunes. No busques el 100%: si cumples el box, las dos rutinas de fuerza y la mayoría de los días de postura, la semana fue buena.</p>
+<p class="suave" data-semana-cuenta></p>
+<ul class="lista-check">
+<li><input type="checkbox" id="s-lu-box" data-semana-check="lu-box"><label for="s-lu-box">Lunes: box</label></li>
+<li><input type="checkbox" id="s-lu-pos" data-semana-check="lu-postura"><label for="s-lu-pos">Lunes: postura 10 min</label></li>
+<li><input type="checkbox" id="s-ma-a" data-semana-check="ma-fuerza"><label for="s-ma-a">Martes: rutina A</label></li>
+<li><input type="checkbox" id="s-ma-pos" data-semana-check="ma-postura"><label for="s-ma-pos">Martes: postura 10 min</label></li>
+<li><input type="checkbox" id="s-mi-cam" data-semana-check="mi-caminar"><label for="s-mi-cam">Miércoles: caminar 30 min (o clase de la mañana)</label></li>
+<li><input type="checkbox" id="s-mi-pos" data-semana-check="mi-postura"><label for="s-mi-pos">Miércoles: postura 10 min</label></li>
+<li><input type="checkbox" id="s-ju-box" data-semana-check="ju-box"><label for="s-ju-box">Jueves: box</label></li>
+<li><input type="checkbox" id="s-ju-pos" data-semana-check="ju-postura"><label for="s-ju-pos">Jueves: postura 10 min</label></li>
+<li><input type="checkbox" id="s-vi-b" data-semana-check="vi-fuerza"><label for="s-vi-b">Viernes: rutina B</label></li>
+<li><input type="checkbox" id="s-vi-pos" data-semana-check="vi-postura"><label for="s-vi-pos">Viernes: postura 10 min</label></li>
+<li><input type="checkbox" id="s-sa" data-semana-check="sa-opcional"><label for="s-sa">Sábado (opcional): sombra y cardio</label></li>
+<li><input type="checkbox" id="s-do" data-semana-check="do-descanso"><label for="s-do">Domingo: descansé de verdad</label></li>
+</ul>
+
+<h2 id="sesiones">Cómo es cada sesión</h2>
+<div class="tabla"><table>
+<thead><tr><th>Sesión</th><th>Qué incluye</th><th>Tiempo</th></tr></thead>
+<tbody>
+<tr><td><a href="../fuerza/rutina-a.html">Rutina A</a></td><td>Calentamiento, 5 ejercicios (flexiones, sentadilla, remo, puente, plancha) y vuelta a la calma.</td><td>30–&#8288;40 min</td></tr>
+<tr><td><a href="../fuerza/rutina-b.html">Rutina B</a></td><td>Calentamiento, 6 ejercicios (zancada, flexiones lentas, peso muerto a una pierna, Y-T-W, plancha lateral, dead bug) y, desde la fase 2, burpees.</td><td>35–&#8288;45 min</td></tr>
+<tr><td><a href="../fuerza/burpees-y-cardio.html#sabado">Sábado opcional</a></td><td>Sombra, cuerda o escaladores y burpees.</td><td>20–&#8288;25 min</td></tr>
+<tr><td><a href="../postura/rutina-diaria.html">Postura diaria</a></td><td>7 ejercicios para cuello, espalda alta y pelvis.</td><td>10 min</td></tr>
+<tr><td><a href="../postura/rutina-diaria.html#pausa">Pausa activa</a></td><td>4 movimientos en la silla y de pie.</td><td>1–&#8288;2 min por hora sentado</td></tr>
+</tbody></table></div>
+
+<h2 id="pruebas">Pruebas cada 4 semanas</h2>
+<p>En las semanas 1, 4, 8 y 12, al empezar la rutina A (después de calentar), haz estas pruebas y anótalas en el <a href="../herramientas/registro.html">registro</a>. Sirven para ver tu avance con números, que motivan más que el espejo, y para ajustar el plan.</p>
+<ul>
+<li><strong>Flexiones:</strong> el máximo seguido con buena técnica. Anota la variante.</li>
+<li><strong>Plancha:</strong> el máximo de tiempo, hasta 2 minutos, parando cuando la cadera empiece a caer.</li>
+<li><strong>Burpees</strong> (desde la semana 4): cuántos haces en un minuto, anotando el nivel.</li>
+<li><strong>Test de la pared</strong> y molestias de la semana: ver <a href="../postura/entender-tu-postura.html#test-pared">Entender tu postura</a>.</li>
+</ul>
+
+<h2 id="semana-mala">Semanas malas y semanas suaves</h2>
+<p>Van a llegar semanas de certámenes, de dormir poco o de enfermarte. Lo que importa es no cortar el hábito:</p>
+<ul>
+<li><strong>Semana con poco tiempo:</strong> haz la versión mínima: el box que puedas, una sola rutina de fuerza con 2 series y 5 minutos de postura al día.</li>
+<li><strong>Cansancio que no se pasa:</strong> si duermes mal varios días, el rendimiento baja dos sesiones seguidas o andas con dolores musculares que no se van, haz una <strong>semana suave</strong>: la mitad de las series y sin burpees. Vuelves con más ganas.</li>
+<li><strong>Enfermedad:</strong> con fiebre o malestar general, no entrenes. Con un resfrío leve, solo caminar y postura.</li>
+<li><strong>Después de una pausa larga</strong> (más de dos semanas sin entrenar), vuelve una fase atrás durante una semana.</li>
+</ul>
+<div class="fin-pagina"><button class="marcar" type="button">Marcar como leída</button></div>
+<nav class="anterior-siguiente" aria-label="Páginas anterior y siguiente"></nav>
+</main>
+<footer class="pie">Guía de entrenamiento: boxeo, fuerza con el propio peso y postura · No reemplaza la evaluación de un profesional de la salud.</footer>
+</body>
+</html>

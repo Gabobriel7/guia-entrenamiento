@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="es" data-raiz="..">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Temporizador · Guía de entrenamiento</title>
+<meta name="description" content="Temporizador para entrenar desde el celular: rounds de box con aviso a los 10 segundos, intervalos de trabajo y descanso, EMOM para burpees y descanso entre series, con sonido y pantalla siempre encendida.">
+<meta name="theme-color" content="#0d6b61">
+<link rel="icon" href="../assets/icono.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/estilo.css">
+<script>try{var t=JSON.parse(localStorage.getItem("guia-entrenamiento:tema"));if(t)document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+<script src="../assets/paginas.js" defer></script>
+<script src="../assets/guia.js" defer></script>
+<script src="../assets/temporizador.js" defer></script>
+</head>
+<body>
+<a class="saltar" href="#contenido">Saltar al contenido</a>
+<header class="barra">
+<button class="boton-barra menu-boton" type="button" aria-controls="menu" aria-expanded="false">Menú</button>
+<a class="marca" href="../index.html">Guía de <span>entrenamiento</span></a>
+<button class="boton-barra tema-boton" type="button" aria-label="Cambiar entre tema claro y oscuro">Tema</button>
+</header>
+<nav id="menu" class="menu" aria-label="Contenido de la guía"></nav>
+<main id="contenido" class="pagina">
+<p class="migas">Herramientas · 1 de 3</p>
+<h1>Temporizador</h1>
+<p class="bajada">Rounds de box, intervalos, EMOM y descanso entre series. Suena en cada cambio, así puedes entrenar sin mirar la pantalla.</p>
+
+<div class="temporizador" id="temporizador">
+<div class="modos" role="group" aria-label="Tipo de temporizador">
+<button type="button" data-modo="box" aria-pressed="true">Rounds de box</button>
+<button type="button" data-modo="intervalos" aria-pressed="false">Intervalos</button>
+<button type="button" data-modo="emom" aria-pressed="false">EMOM</button>
+<button type="button" data-modo="descanso" aria-pressed="false">Descanso entre series</button>
+</div>
+
+<div class="ajustes campos" data-ajustes="box">
+<label>Rounds <input type="number" id="box-rounds" min="1" max="15" value="3" inputmode="numeric"></label>
+<label>Duración del round
+<select id="box-round"><option value="60">1:00</option><option value="90">1:30</option><option value="120" selected>2:00</option><option value="180">3:00</option></select></label>
+<label>Descanso
+<select id="box-descanso"><option value="30">0:30</option><option value="45">0:45</option><option value="60" selected>1:00</option></select></label>
+<label>Aviso <span><input type="checkbox" id="box-aviso" checked> 3 pitidos rápidos a 10 s del final</span></label>
+</div>
+
+<div class="ajustes campos" data-ajustes="intervalos" hidden>
+<label>Trabajo (segundos) <input type="number" id="int-trabajo" min="5" max="600" value="30" inputmode="numeric"></label>
+<label>Descanso (segundos) <input type="number" id="int-descanso" min="0" max="600" value="30" inputmode="numeric"></label>
+<label>Rondas <input type="number" id="int-rondas" min="1" max="50" value="6" inputmode="numeric"></label>
+</div>
+
+<div class="ajustes campos" data-ajustes="emom" hidden>
+<label>Minutos <input type="number" id="emom-minutos" min="1" max="30" value="5" inputmode="numeric"></label>
+</div>
+
+<div class="ajustes" data-ajustes="descanso" hidden>
+<div class="atajos" role="group" aria-label="Empezar un descanso">
+<button type="button" data-segundos="45">45 s</button>
+<button type="button" data-segundos="60">1 min</button>
+<button type="button" data-segundos="90">1:30</button>
+<button type="button" data-segundos="120">2 min</button>
+</div>
+<div class="campos"><label>Otro (segundos) <input type="number" id="desc-segundos" min="5" max="600" value="90" inputmode="numeric"></label></div>
+</div>
+
+<div class="pantalla">
+<p class="fase-nombre" id="t-fase" aria-live="polite">Listo para empezar</p>
+<p class="reloj" id="t-reloj">2:00</p>
+<p class="fase-siguiente" id="t-siguiente"></p>
+<div class="progreso"><span id="t-barra"></span></div>
+</div>
+
+<div class="botones">
+<button type="button" class="boton" id="t-iniciar">Iniciar</button>
+<button type="button" class="boton secundario" id="t-reiniciar">Reiniciar</button>
+<label><input type="checkbox" id="t-sonido" checked> Sonido</label>
+</div>
+</div>
+<noscript><p class="ojo">El temporizador necesita JavaScript activado.</p></noscript>
+
+<nav class="indice-pagina" aria-label="En esta página"></nav>
+
+<h2 id="modos">Para qué sirve cada modo</h2>
+<div class="tabla"><table>
+<thead><tr><th>Modo</th><th>Para qué</th><th>Ajuste sugerido</th></tr></thead>
+<tbody>
+<tr><td>Rounds de box</td><td><a href="../box/sombra-y-combinaciones.html">Sombra</a> y cuerda en rounds</td><td>Fases 1 y 2: 2:00 con 1:00 de descanso. Fase 3: 3:00.</td></tr>
+<tr><td>Intervalos</td><td><a href="../fuerza/burpees-y-cardio.html#escaladores">Escaladores</a>, cuerda, planchas</td><td>30 s de trabajo y 30 de descanso, 6 rondas.</td></tr>
+<tr><td>EMOM</td><td><a href="../fuerza/burpees-y-cardio.html#en-tu-semana">Burpees</a></td><td>5 minutos en la fase 2; 8 a 10 en la fase 3.</td></tr>
+<tr><td>Descanso entre series</td><td>Las rutinas <a href="../fuerza/rutina-a.html">A</a> y <a href="../fuerza/rutina-b.html">B</a></td><td>Toca el tiempo al terminar cada serie: parte al tiro.</td></tr>
+</tbody></table></div>
+<p>Para la plancha o la plancha lateral usa <strong>Intervalos</strong> con 1 ronda y el tiempo de tu fase.</p>
+
+<h2 id="sonidos">Qué significa cada sonido</h2>
+<ul>
+<li><strong>Dos pitidos agudos:</strong> empieza el trabajo (un round, un intervalo o un minuto del EMOM).</li>
+<li><strong>Un pitido grave y largo:</strong> empieza el descanso.</li>
+<li><strong>Tres pitidos muy rápidos:</strong> quedan 10 segundos del round (solo en rounds de box).</li>
+<li><strong>Pitidos cortos:</strong> cuenta regresiva de los últimos 3 segundos de cada fase.</li>
+<li><strong>Tres tonos:</strong> terminaste.</li>
+</ul>
+<p>Antes de cada secuencia hay 5 segundos para prepararte. En los celulares que lo permiten, además vibra en cada cambio.</p>
+
+<h2 id="consejos">Consejos para usarlo</h2>
+<ul>
+<li><strong>La pantalla no se apaga</strong> mientras corre el temporizador, en los navegadores que lo permiten (Chrome y Firefox recientes, y Safari desde iOS 16.4). Si tu celular la apaga igual, sube el tiempo de bloqueo en los ajustes mientras entrenas.</li>
+<li><strong>Si cambias de aplicación</strong>, el tiempo sigue contando bien, pero los pitidos pueden atrasarse o no sonar. Al volver, el reloj está al día.</li>
+<li><strong>Para tenerlo a mano:</strong> en el navegador del celular usa "Agregar a pantalla de inicio" y queda como una aplicación más.</li>
+<li><strong>Puedes llegar directo a un modo</strong> desde las otras páginas: los enlaces de la guía abren el modo que corresponde.</li>
+</ul>
+<div class="fin-pagina"><button class="marcar" type="button">Marcar como leída</button></div>
+<nav class="anterior-siguiente" aria-label="Páginas anterior y siguiente"></nav>
+</main>
+<footer class="pie">Guía de entrenamiento: boxeo, fuerza con el propio peso y postura · No reemplaza la evaluación de un profesional de la salud.</footer>
+</body>
+</html>
